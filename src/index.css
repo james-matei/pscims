@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+@theme {
+  --color-psc-green: #0B7A4B;
+  --color-psc-green-dark: #09653E;
+  --color-psc-gold: #C9A227;
+}
